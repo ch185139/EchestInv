@@ -1,0 +1,26 @@
+name: EchestInv
+version: 1.0.0
+main: com.example.echestinv.EchestInvPlugin
+api-version: '1.21'
+description: Open your own or other players' ender chests and inventories.
+author: YourName
+
+commands:
+  echest:
+    description: Open your own ender chest or another player's ender chest.
+    usage: /echest [player]
+  inv:
+    description: Open another player's inventory.
+    usage: /inv <player>
+    aliases: [invess]
+
+permissions:
+  echestinv.echest.self:
+    description: Allows opening your own ender chest with /echest
+    default: false
+  echestinv.echest.other:
+    description: Allows opening another player's ender chest with /echest <player>
+    default: false
+  echestinv.inv.other:
+    description: Allows opening another player's inventory with /inv or /invess
+    default: false
